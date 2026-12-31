@@ -14,3 +14,8 @@ As a Tester, I want to use the System, so I can identify and fix the bugs,errors
 
 ### US-5:Facultiy Cordinator
 As a Facultiy Cordinator,I Want to Use the system,so that i an manage a attendance.
+
+### US-7:Student Dasboard
+As a student,I want acces  a dashboard , so that i can view my profile ,registered upcomeing events and notifications in one place
+
+
