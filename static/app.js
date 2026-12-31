@@ -1,0 +1,2 @@
+document.querySelectorAll('form.delete').forEach(form=>form.addEventListener('submit',e=>{if(!confirm('Delete this record? Deleting a student also deletes related attendance and fees.'))e.preventDefault();}));
+const search=document.getElementById('search');if(search)search.addEventListener('input',()=>{const q=search.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(row=>{row.hidden=!row.textContent.toLowerCase().includes(q);});});

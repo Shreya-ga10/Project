@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h2>Dashboard</h2><div class="cards">{% for m,n in counts.items() %}<a class="card" href="/{{m}}"><strong>{{n}}</strong><span>{{m|title}} records</span></a>{% endfor %}</div><p>Select a module to add, view, edit or delete records.</p>{% endblock %}
