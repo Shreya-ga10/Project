@@ -12,3 +12,5 @@ As a Admin , I want to use the system , so I Can manage the Sytstem registration
 ###US-4: Tester
 As a Tester, I want to use the System, so I can identify and fix the bugs,errors.
 
+### US-5:Facultiy Cordinator
+As a Facultiy Cordinator,I Want to Use the system,so that i an manage a attendance.
