@@ -18,4 +18,8 @@ As a Facultiy Cordinator,I Want to Use the system,so that i an manage a attendan
 ### US-7:Student Dasboard
 As a student,I want acces  a dashboard , so that i can view my profile ,registered upcomeing events and notifications in one place
 
+### US-8view registation status
+As a student I want to check my resitation status so that i can know  whether my pparticipation in confime
+
+
 
